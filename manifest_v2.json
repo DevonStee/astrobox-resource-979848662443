@@ -27,15 +27,10 @@
     }
   ],
   "downloads": {
-    "xmb9": {
-      "version": "0.0.2",
-      "file_name": "downloads/CRT Bulge Band9.face",
-      "versionCode": 2
-    },
     "xmrw6": {
-      "version": "0.0.1",
+      "version": "0.0.2",
       "file_name": "downloads/CRT Bulge RW6.face",
-      "versionCode": 1,
+      "versionCode": 2,
       "updatelogs": [
         {
           "version": "0.0.0",
@@ -46,6 +41,33 @@
           "content": "修正 REDMI Watch 6 屏幕四角内容被切的问题"
         }
       ]
+    },
+    "xmb9p": {
+      "version": "0.0.1",
+      "file_name": "downloads/CRT Bulge PRO.face",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "0.0.0",
+          "content": "新增小米手环 9 Pro / 10 Pro 支持"
+        }
+      ]
+    },
+    "xmb10p": {
+      "version": "0.0.1",
+      "file_name": "downloads/CRT Bulge PRO.face",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "0.0.0",
+          "content": "新增小米手环 9 Pro / 10 Pro 支持"
+        }
+      ]
+    },
+    "xmb9": {
+      "version": "0.0.2",
+      "file_name": "downloads/CRT Bulge Band9.face",
+      "versionCode": 2
     },
     "xmb10": {
       "version": "0.0.2",
@@ -104,28 +126,6 @@
         {
           "version": "0.0.2",
           "content": "表盘图片换成不压缩的新固件格式：修复部分手环 11 黑屏，保留首次亮屏不卡"
-        }
-      ]
-    },
-    "xmb9p": {
-      "version": "0.0.0",
-      "file_name": "downloads/CRT Bulge PRO.face",
-      "versionCode": 0,
-      "updatelogs": [
-        {
-          "version": "0.0.0",
-          "content": "新增小米手环 9 Pro / 10 Pro 支持"
-        }
-      ]
-    },
-    "xmb10p": {
-      "version": "0.0.0",
-      "file_name": "downloads/CRT Bulge PRO.face",
-      "versionCode": 0,
-      "updatelogs": [
-        {
-          "version": "0.0.0",
-          "content": "新增小米手环 9 Pro / 10 Pro 支持"
         }
       ]
     }
