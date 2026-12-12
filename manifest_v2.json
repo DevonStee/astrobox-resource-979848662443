@@ -131,6 +131,12 @@
     }
   },
   "ext": {
+    "i18n": {
+      "en": {
+        "name": "CRT BULGE",
+        "description": "## This update\n\n- Smart Band 9 Pro / 10 Pro: AOD reverted to the previous version, fixing AOD flicker\n\n## Supported devices\n\n- Xiaomi Smart Band 10 / 11 (incl. NFC)\n- Xiaomi Smart Band 9\n- Smart Band 9 Pro / 10 Pro\n- REDMI Watch 6\n\n## About\n\nCRT BULGE — curved phosphor screen, green terminal\n\nIt's based on the curved screen of the open-source terminal cool-retro-term. I pushed its curvature to an exaggerated extreme, so the time bulges out from the middle of the screen.\n\nOn wake, the screen first flashes static.\n\nAfter that the four digits keep flowing, each one moving in a different way.\n\nUpdate: made Smart Band 9 Pro / 10 Pro versions, and also added a REDMI Watch 6 version\n\nPixel font: PxPlus IBM VGA 8x16, by VileR (int10h.org), CC BY-SA 4.0\n\nOh, and head over to Xiaohongshu (RedNote) @叫我Brin就好 for more details and to share your ideas with me"
+      }
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
